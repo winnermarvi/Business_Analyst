@@ -1,10 +1,11 @@
 import streamlit as st
 import pandas as pd
 import requests
-from dotenv import load_dotenv
-import os
 
-load_dotenv()
+import os
+from dotenv import load_dotenv
+
+load_dotenv()  # loads variables from .env into the environment
 
 BACKEND_URL = os.getenv("BACKEND_URL")
 
