@@ -1,0 +1,17 @@
+[project]
+name = "business-analyst"
+version = "0.1.0"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "streamlit==1.49.0",
+    "pandas==2.3.1",
+    "requests",
+    "python-dotenv",
+    "plotly",
+]
+
+[tool.poetry]
+package-mode = false
+
+[tool.vercel]
+entrypoint = "src.api.app:app"
