@@ -1,6 +1,16 @@
 [project]
 name = "business-analyst"
 version = "0.1.0"
+dependencies = [
+    "streamlit",
+    "requests",
+    "python-dotenv",
+    "pandas",
+    "numpy",
+    "scikit-learn",
+    "matplotlib",
+    "plotly"
+]
 
 [tool.poetry]
 package-mode = false
