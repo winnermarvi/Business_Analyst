@@ -5,9 +5,19 @@ requires-python = ">=3.11,<3.14"
 dependencies = [
     "streamlit==1.49.0",
     "pandas==2.3.1",
-    "requests",
-    "python-dotenv",
+    "fastapi",
+    "uvicorn[standard]",
+    "numpy",
+    "scikit-learn",
+    "matplotlib",
     "plotly",
+    "groq",
+    "reportlab",
+    "python-dotenv",
+    "python-multipart",
+    "pydantic",
+    "requests",
+    "openpyxl",
 ]
 
 [tool.poetry]
