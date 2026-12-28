@@ -1,4 +1,13 @@
+# Force Vercel to use requirements.txt instead of pyproject.toml
+pyproject.toml
+poetry.lock
+uv.lock
+
+# Exclude frontend and large local files
 frontend/
+.venv/
+venv/
+__pycache__/
 *.csv
 *.xlsx
 *.pkl
