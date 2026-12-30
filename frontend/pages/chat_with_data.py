@@ -105,9 +105,9 @@ st.markdown("---")
 st.markdown("### 💬 Conversation")
 
 # 5. Render everything together flawlessly
-for msg in st.session_state["conversation_history"]:
+for i, msg in enumerate(st.session_state["conversation_history"]):
     with st.chat_message(msg["role"]):
-        
+
         st.write(msg["content"])
 
         if msg.get("chart"):
@@ -116,5 +116,6 @@ for msg in st.session_state["conversation_history"]:
 
             st.plotly_chart(
                 fig,
-                width='stretch'
+                width='stretch',
+                key=f"chat_chart_{i}"
             )

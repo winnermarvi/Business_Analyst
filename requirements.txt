@@ -1,5 +1,4 @@
 faiss-cpu
-fastembed
 fastapi
 uvicorn
 python-multipart
